@@ -1,0 +1,2 @@
+# komlongcoder
+softwaredeveloper
