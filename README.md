@@ -1,2 +1,3 @@
 # komlongcoder
-softwaredeveloper
+softwareengineering
+softwaerdeverloper
